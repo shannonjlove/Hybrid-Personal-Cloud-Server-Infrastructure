@@ -101,7 +101,7 @@ memory(command='view', path='/memories')
 
 The skill covers: MCP tool vs REST API decision logic, all six MCP commands, all REST endpoints with curl examples, file organization conventions, access matrix, and security boundaries. Read it before touching memory if anything is unclear.
 
-**Memory file naming:** Files are named by topic (`infra/nexus.md`), not by timestamp. The `YYYY-MM-DD_HH-MM_category_UUID` convention used elsewhere does NOT apply here — memory files are living documents, not point-in-time artifacts. Write once, update in place with `str_replace`.
+**Memory file naming:** Files are named by topic (`infra/nexus.md`), not by timestamp. The `[PARA]_[YYYY-MM-DD]__[DOCID]__[TITLE]__[vMAJOR-MINOR]__[SHA8].[ext]` convention used elsewhere does NOT apply here — memory files are living documents, not point-in-time artifacts. Write once, update in place with `str_replace`.
 
 ## Key directories
 

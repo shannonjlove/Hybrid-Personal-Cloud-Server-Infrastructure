@@ -118,7 +118,7 @@ Flat files are fine for a handful of notes. Once there are more than ~5 files, s
   README.md           ← index — what's in here and where to look
 ```
 
-**Write once, update in place.** Don't create a new file each session for the same topic — that just fragments the context. Keep one `infra/nexus.md` and use `str_replace` (or the PATCH equivalent) to update it as facts change. The file naming convention Shannon uses for other artifacts (`YYYY-MM-DD_HH-MM_category-subcategory_description_UUID24.ext`) does not apply here — memory files are named by topic, not by timestamp, precisely because they're living documents, not point-in-time artifacts.
+**Write once, update in place.** Don't create a new file each session for the same topic — that just fragments the context. Keep one `infra/nexus.md` and use `str_replace` (or the PATCH equivalent) to update it as facts change. The file naming convention Shannon uses for other artifacts (`[PARA]_[YYYY-MM-DD]__[DOCID]__[TITLE]__[vMAJOR-MINOR]__[SHA8].[ext]`) does not apply here — memory files are named by topic, not by timestamp, precisely because they're living documents, not point-in-time artifacts.
 
 ## Retrieving specific information
 

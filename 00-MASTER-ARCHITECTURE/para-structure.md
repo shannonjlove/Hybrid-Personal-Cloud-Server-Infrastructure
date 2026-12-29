@@ -17,7 +17,7 @@ This infrastructure follows the PARA methodology (Projects, Areas, Resources, Ar
 
 **File Storage**: Hazel rules (11 PARA-based) automatically route files into the correct category based on naming conventions and metadata.
 
-**Naming Convention**: `YYYY-MM-DD_HH-MM_category-subcategory_description_UUID24.ext`
+**Naming Convention**: `[PARA]_[YYYY-MM-DD]__[DOCID]__[TITLE]__[vMAJOR-MINOR]__[SHA8].[ext]`
 
 **Automation**: 8 shell scripts + LaunchAgents for scheduled PARA-based file routing and organization.
 

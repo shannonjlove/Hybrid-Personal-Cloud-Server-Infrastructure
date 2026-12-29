@@ -5,7 +5,7 @@ Automated file routing based on PARA categories, naming conventions, and metadat
 ## Role
 
 - Ingest pipeline: new files routed to correct PARA category
-- Naming convention enforcement: YYYY-MM-DD_HH-MM_category-subcategory_description_UUID24.ext
+- Naming convention enforcement: [PARA]_[YYYY-MM-DD]__[DOCID]__[TITLE]__[vMAJOR-MINOR]__[SHA8].[ext]
 - 8 shell scripts for routing logic
 - LaunchAgents for scheduled execution
 
