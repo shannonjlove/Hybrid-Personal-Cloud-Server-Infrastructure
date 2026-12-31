@@ -1,0 +1,27 @@
+{
+  "docid": "PENDING-LOVECLOUD-STORAGE",
+  "previous_docids": [],
+  "canonical_status": false,
+  "canonical_filename": "070000_2026-12-31__PENDING-LOVECLOUD-STORAGE__lovecloud-storage-workflow-handoff__v1-0__2a4e62c6.md",
+  "original_filename": null,
+  "para_code": "070000",
+  "para_category": "SYSTEM-AUTOMATION",
+  "semantic_title": "LoveCloud storage workflow and ledger service: handoff",
+  "version": "v1-0",
+  "prior_version": null,
+  "sha256": "2a4e62c6bf1da1282c77ae9a9c2515252019b192d036247d3e7fd4fe38b9f02b",
+  "sha8": "2a4e62c6",
+  "byte_length": 19845,
+  "mime_type": "text/markdown",
+  "timestamps": {
+    "document_date": "2026-12-31"
+  },
+  "tags": [],
+  "governance": {
+    "sensitivity": "Internal",
+    "review_state": "needs-review"
+  },
+  "mirror": {
+    "status": "not_verified"
+  }
+}

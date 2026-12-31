@@ -1,0 +1,27 @@
+{
+  "docid": "PENDING-LOVECLOUD-STORAGE",
+  "previous_docids": [],
+  "canonical_status": false,
+  "canonical_filename": "070000_2026-12-31__PENDING-LOVECLOUD-STORAGE__lovecloud-storage-workflow-flowchart__v1-0__e12ac546.pdf",
+  "original_filename": null,
+  "para_code": "070000",
+  "para_category": "SYSTEM-AUTOMATION",
+  "semantic_title": "LoveCloud storage workflow: flowchart",
+  "version": "v1-0",
+  "prior_version": null,
+  "sha256": "e12ac5466742782bb2ce29e61c44177692dbe582dfae55d204492dfa79f56531",
+  "sha8": "e12ac546",
+  "byte_length": 22832,
+  "mime_type": "application/pdf",
+  "timestamps": {
+    "document_date": "2026-12-31"
+  },
+  "tags": [],
+  "governance": {
+    "sensitivity": "Internal",
+    "review_state": "needs-review"
+  },
+  "mirror": {
+    "status": "not_verified"
+  }
+}
